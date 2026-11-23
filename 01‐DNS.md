@@ -72,20 +72,32 @@ sudo firewall-cmd --list-all
 <img width="940" height="319" alt="image" src="https://github.com/user-attachments/assets/f99f8a7d-dd02-43db-b1d1-45d36bdaaeac" />
 
 * **02 Archivo de zona y validación:**
-  *(Arrastrar aquí image29.png)*
-  *(Arrastrar aquí image10.png)*
+  
+<img width="940" height="608" alt="image" src="https://github.com/user-attachments/assets/977020cb-d341-44b8-b674-48a34613b0ea" />
+<img width="866" height="445" alt="image" src="https://github.com/user-attachments/assets/c98da1b7-dc03-4107-b6bf-dd992a9e4570" />
+
 * **03 Reglas de Firewall para DNS:**
-  *(Arrastrar aquí image11.png)*
+  
+<img width="940" height="565" alt="image" src="https://github.com/user-attachments/assets/6f3e4051-4700-458f-b993-3123533353e3" />
 * **04 Estado del servicio `named` y SELinux:**
-  *(Arrastrar aquí image30.png)*
+  
+<img width="940" height="454" alt="image" src="https://github.com/user-attachments/assets/d0dba141-bfdd-45bd-a453-00c43efa7f37" />
+
 * **05 Pruebas locales con `dig` (`127.0.0.1`):**
-  *(Arrastrar aquí image12.png)*
-  *(Arrastrar aquí image13.png)*
+  
+<img width="940" height="1088" alt="image" src="https://github.com/user-attachments/assets/3429b099-ea5b-4264-b1cd-1655f7681207" />
+  
+<img width="940" height="906" alt="image" src="https://github.com/user-attachments/assets/63710340-633c-47b5-87cb-c25d6f9ba242" />
+
 * **06 Pruebas de resolución apuntando a la IP del servidor (`192.168.18.226`):**
-  *(Arrastrar aquí image14.png)*
-  *(Arrastrar aquí image15.png)*
+  
+<img width="940" height="615" alt="image" src="https://github.com/user-attachments/assets/8b3dbf4e-fd94-4a8c-86bb-337bbfdd6a61" />
+
+<img width="940" height="690" alt="image" src="https://github.com/user-attachments/assets/8b54b514-15af-48d5-b38f-4bd4b0979bdc" />
+
 * **07 Prueba de resolución desde cliente Windows (`nslookup`):**
-  *(Arrastrar aquí image16.png)*
+  
+<img width="877" height="1152" alt="image" src="https://github.com/user-attachments/assets/95a6d328-626e-4c80-8a5a-3aadd04a057f" />
 
 ### Troubleshooting (Incidente y Solución)
 * **Incidente:** Al ejecutar `nslookup web.jyanza.lab` desde la máquina cliente Windows sin especificar el servidor DNS, el cliente consultaba al router de la red y no resolvía el dominio interno `jyanza.lab`. Además, en los registros de `named` aparecían avisos de resolución externa (`network unreachable resolving` en IPv6).
