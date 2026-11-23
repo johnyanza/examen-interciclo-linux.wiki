@@ -45,23 +45,31 @@ sudo firewall-cmd --list-all
 
 ## 04 Pruebas de Aceptación y Troubleshooting
 * **Evidencias de identificación y conectividad (10 paquetes ICMP a Internet):**
-  * 
+  * **01 Identificación del servidor:**
+
 <img width="940" height="735" alt="image" src="https://github.com/user-attachments/assets/71a62782-1174-4189-a365-7a97a0fa166d" />
-  
+  * **02 Prueba de ping hacia Internet (8.8.8.8 — 10 paquetes):**
+
 <img width="940" height="458" alt="image" src="https://github.com/user-attachments/assets/f9060f6c-eafe-42ad-b8e9-0f426aa590eb" />
-  
+  * **03 Prueba de ping hacia DNS externo (google.com — 10 paquetes):**
+
 <img width="940" height="679" alt="image" src="https://github.com/user-attachments/assets/c6ba7791-9544-4a84-a47b-8ffd4fefe0c1" />
 
-  
+  * **04 Verificación de SELinux en modo Enforcing:**
+
 <img width="525" height="113" alt="image" src="https://github.com/user-attachments/assets/7f11d5cf-821a-4259-adb8-cbf84726d325" />
 
-  
+  * **05 Verificación de Firewall activo:**
+
 <img width="940" height="408" alt="image" src="https://github.com/user-attachments/assets/e2a45a63-d90d-4041-88c8-077704807e5d" />
 
-  
-<img width="940" height="460" alt="image" src="https://github.com/user-attachments/assets/584232cf-3d00-41b2-9257-f7d1557ed2a1" />
-<img width="844" height="183" alt="image" src="https://github.com/user-attachments/assets/f5c8277c-cebe-4f9a-acf1-f8e5d7bd59ce" />
+  * **06 Reglas iniciales de Firewall:**
 
+<img width="940" height="460" alt="image" src="https://github.com/user-attachments/assets/584232cf-3d00-41b2-9257-f7d1557ed2a1" />
+* **07 Carpeta de respaldos `/root/backups_interciclo`
+
+<img width="844" height="183" alt="image" src="https://github.com/user-attachments/assets/f5c8277c-cebe-4f9a-acf1-f8e5d7bd59ce" />
+* **08 Hostname e IP final:**
  
 <img width="940" height="494" alt="image" src="https://github.com/user-attachments/assets/32d75734-589e-4a1d-b5cf-fa57886fbc64" />
 
