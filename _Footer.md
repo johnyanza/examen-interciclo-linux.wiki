@@ -3,7 +3,7 @@
 **Estudiante:** John Stalyn Yanza Guaman  
 **Identificación:** 0107417958  
 **Institución:** Universidad de Cuenca  
-**Asignatura:** S01 — Administración de Sistemas Operativos / Redes  
+ **Asignatura:** Sistemas de Redes Operativos I (S01)
 **Modalidad:** Individual  
 
 ---
