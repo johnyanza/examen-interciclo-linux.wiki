@@ -8,7 +8,7 @@
 
 ---
 
-## 📋 Resumen del Proyecto
+## Resumen del Proyecto
 Despliegue, aseguramiento (hardening) y validación de una infraestructura integrada de servicios de red sobre **CentOS Stream 10** en entorno virtualizado (VirtualBox), manteniendo activos los mecanismos de protección **SELinux (Enforcing)** y **firewalld**.
 
 ### Datos Generales del Nodo
@@ -24,7 +24,7 @@ Despliegue, aseguramiento (hardening) y validación de una infraestructura integ
 
 ---
 
-## 🗂️ Índice de Documentación Técnica
+## Índice de Documentación Técnica
 * [[00-Entorno-Base]] — Identificación del servidor, conectividad, directorios de respaldo y políticas base de seguridad.
 * [[01-DNS]] — Implementación de servidor autoritativo BIND para la zona `jyanza.lab`.
 * [[02-HTTPD]] — Despliegue de servidor web Apache, personalización institucional y validación HTTP.
