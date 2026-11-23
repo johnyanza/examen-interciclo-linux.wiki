@@ -44,24 +44,28 @@ sudo firewall-cmd --list-all
 * **Política aplicada:** Acceso restringido únicamente a los servicios administrativos base (`cockpit`, `dhcpv6-client`, `ssh`) sobre la interfaz `enp0s3`.
 
 ## 04 Pruebas de Aceptación y Troubleshooting
-### Evidencias funcionales
-* **01 Identificación del servidor:**
-  ![01_identificacion_servidor.png][image1]
-* **02 Prueba de ping hacia Internet (8.8.8.8 - 10 paquetes):**
-  ![02_ping_internet.png][image2]
-* **03 Prueba de ping hacia DNS externo (google.com - 10 paquetes):**
-  ![03_ping_google_dns.png][image3]
-* **04 Verificación de SELinux en modo Enforcing:**
-  ![04_selinux_enforcing.png][image4]
-* **05 Verificación de Firewall activo:**
-  ![05_firewall_activo.png][image5]
-* **06 Reglas iniciales de Firewall:**
-  ![06_firewall_reglas_iniciales.png][image6]
-* **07 Carpeta de respaldos `/root/backups_interciclo`:**
-  ![07_carpeta_backups.png][image7]
-* **08 Hostname e IP final:**
-  ![08_hostname_ip_final.png][image8]
+* **Evidencias de identificación y conectividad (10 paquetes ICMP a Internet):**
+  * 
+<img width="940" height="735" alt="image" src="https://github.com/user-attachments/assets/71a62782-1174-4189-a365-7a97a0fa166d" />
+  
+<img width="940" height="458" alt="image" src="https://github.com/user-attachments/assets/f9060f6c-eafe-42ad-b8e9-0f426aa590eb" />
+  
+<img width="940" height="679" alt="image" src="https://github.com/user-attachments/assets/c6ba7791-9544-4a84-a47b-8ffd4fefe0c1" />
 
-### Troubleshooting (Incidente y Solución)
-* **Incidente:** El usuario estándar `jyanza` no tenía permisos de escritura ni lectura directa sobre `/root/backups_interciclo` al intentar listar o copiar configuraciones sin elevación de privilegios (`Permission denied`).
-* **Solución:** Se mantuvo el permiso estricto `chmod 700` por seguridad para proteger copias de archivos críticos del sistema y se ejecutaron todas las operaciones de respaldo anteponiendo `sudo`.
+  
+<img width="525" height="113" alt="image" src="https://github.com/user-attachments/assets/7f11d5cf-821a-4259-adb8-cbf84726d325" />
+
+  
+<img width="940" height="408" alt="image" src="https://github.com/user-attachments/assets/e2a45a63-d90d-4041-88c8-077704807e5d" />
+
+  
+<img width="940" height="460" alt="image" src="https://github.com/user-attachments/assets/584232cf-3d00-41b2-9257-f7d1557ed2a1" />
+<img width="844" height="183" alt="image" src="https://github.com/user-attachments/assets/f5c8277c-cebe-4f9a-acf1-f8e5d7bd59ce" />
+
+ 
+<img width="940" height="494" alt="image" src="https://github.com/user-attachments/assets/32d75734-589e-4a1d-b5cf-fa57886fbc64" />
+
+
+* **Troubleshooting (Incidente y Solución):**
+  * **Incidente:** El usuario estándar `jyanza` no tenía permisos de escritura ni lectura directa sobre `/root/backups_interciclo` al intentar listar o copiar configuraciones sin elevación de privilegios (`Permission denied`).
+  * **Solución:** Se mantuvo el permiso estricto `chmod 700` por seguridad para proteger copias de archivos críticos del sistema y se ejecutaron todas las operaciones de respaldo anteponiendo `sudo`.
